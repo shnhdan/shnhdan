@@ -90,18 +90,6 @@ design → build → test → scale
 
 ---
 
-## 📊 activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shnhdan&show_icons=true&theme=buefy&hide_border=true&title_color=667eea&icon_color=f5576c&text_color=444444&ring_color=f093fb"/>
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=shnhdan&theme=buefy&hide_border=true&ring=f5576c&fire=f093fb&currStreakLabel=667eea&sideLabels=888888"/>
-</p>
-<p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shnhdan&layout=compact&theme=buefy&hide_border=true&title_color=667eea&text_color=444444"/>
-</p>
-
----
-
 ## 🌱 currently learning
 
 <p align="center">
