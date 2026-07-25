@@ -1,5 +1,5 @@
 <h1 align="center">✦ SHANAH ✦</h1>
-<p align="center"><i>Data Engineer · Systems Builder · ML Practitioner</i></p>
+<p align="center"><i>Learning Data Engineering · Systems Builder · ML Practitioner</i></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=667EEA&center=true&vCenter=true&width=520&lines=Data+Engineering;Machine+Learning;Systems+Builder;Backend+%2B+Frontend+Focused;design+%E2%86%92+build+%E2%86%92+test+%E2%86%92+scale" alt="Typing SVG" />
@@ -98,10 +98,6 @@ design → build → test → scale
 </p>
 <p align="center">
   <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shnhdan&layout=compact&theme=buefy&hide_border=true&title_color=667eea&text_color=444444"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shnhdan&bg_color=ffffff&color=667eea&line=f5576c&point=f093fb&area=true&hide_border=true&area_color=ede9fe"/>
 </p>
 
 ---
